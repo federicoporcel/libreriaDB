@@ -1,0 +1,87 @@
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller II Final.csproj.AssemblyReference.cache
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.AgregarProducto.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.AgregarTipoDeUsuario.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.AgregarUsuario.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.EfectuarVenta.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.EliminarUsuario.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.GestionarVentas.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.login.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.Menu.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.ModificarUsuario.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.MostrarDetalle.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller II Final.csproj.GenerateResource.cache
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Taller II Final.exe.config
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Taller II Final.exe
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Taller II Final.pdb
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.Properties.Resources.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller II Final.csproj.CoreCompileInputs.cache
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller II Final.exe
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller II Final.pdb
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.EliminarProducto.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.MostrarCatalogo.resources
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.barcodes.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.bouncy-castle-connector.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.commons.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.forms.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.io.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.kernel.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.layout.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.pdfa.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.pdfua.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.sign.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.styledxmlparser.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.svg.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Newtonsoft.Json.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Buffers.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Memory.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Numerics.Vectors.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.ValueTuple.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.barcodes.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.bouncy-castle-connector.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.commons.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.forms.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.io.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.kernel.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.layout.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.pdfa.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.pdfua.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.sign.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.styledxmlparser.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.svg.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Newtonsoft.Json.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Buffers.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Memory.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Numerics.Vectors.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\System.ValueTuple.xml
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller I.715F8B7F.Up2Date
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\BouncyCastle.Cryptography.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.bouncy-castle-adapter.dll
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\BouncyCastle.Cryptography.xml
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\itext.bouncy-castle-adapter.xml
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.ModificarProducto.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.InsertarMetodoDePago.resources
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller_II_Final.RealizarBackupBaseDeDatos.resources
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Taller II Final.exe.manifest
+D:\Facu\Taller II Final\Taller II Final\bin\Debug\Taller II Final.application
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller II Final.exe.manifest
+D:\Facu\Taller II Final\Taller II Final\obj\Debug\Taller II Final.application
